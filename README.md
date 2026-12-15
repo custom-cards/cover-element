@@ -1,5 +1,7 @@
 # Cover Element
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=cover-element&category=plugin)
+
 An element that allows cover/blinds control in a [Home Assistant](https://github.com/home-assistant/home-assistant) [picture-elements](https://www.home-assistant.io/lovelace/picture-elements/) card.
 
 <img src="https://github.com/custom-cards/cover-element/blob/master/docs/Cover-main.JPG?raw=true" width="450">
@@ -46,6 +48,8 @@ An element that allows cover/blinds control in a [Home Assistant](https://github
         left: 53%
 ```
 
+<!-- ha-marketplace:exclude-start -->
+
 ## Install
 
 ### Simple install
@@ -90,6 +94,8 @@ To do this, go to Configure UI -> Raw Config Editor and paste this under resourc
     card_urls:
       - https://raw.githubusercontent.com/custom-cards/cover-element/master/tracker.json
   ```
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Updating
 1. Find your `cover-element-bundle.js` file in `config/www` or wherever you ended up storing it.
