@@ -1,4 +1,4 @@
-import { supportsFeature } from "./supports-feature";
+import { supportsFeature } from "./supports-feature.js";
 
 /* eslint-enable no-bitwise */
 export default class CoverEntity {
@@ -109,7 +109,7 @@ export default class CoverEntity {
 
   setCoverTiltPosition(tiltPosition) {
     this.callService("set_cover_tilt_position", {
-      tilt_position: tiltPosition,
+      tilt_position: tiltPosition
     });
   }
 
@@ -121,21 +121,21 @@ export default class CoverEntity {
   }
 }
 
-export const supportsOpen = (stateObj) => supportsFeature(stateObj, 1);
+export const supportsOpen = stateObj => supportsFeature(stateObj, 1);
 
-export const supportsClose = (stateObj) => supportsFeature(stateObj, 2);
+export const supportsClose = stateObj => supportsFeature(stateObj, 2);
 
-export const supportsSetPosition = (stateObj) => supportsFeature(stateObj, 4);
+export const supportsSetPosition = stateObj => supportsFeature(stateObj, 4);
 
-export const supportsStop = (stateObj) => supportsFeature(stateObj, 8);
+export const supportsStop = stateObj => supportsFeature(stateObj, 8);
 
-export const supportsOpenTilt = (stateObj) => supportsFeature(stateObj, 16);
+export const supportsOpenTilt = stateObj => supportsFeature(stateObj, 16);
 
-export const supportsCloseTilt = (stateObj) => supportsFeature(stateObj, 32);
+export const supportsCloseTilt = stateObj => supportsFeature(stateObj, 32);
 
-export const supportsStopTilt = (stateObj) => supportsFeature(stateObj, 64);
+export const supportsStopTilt = stateObj => supportsFeature(stateObj, 64);
 
-export const supportsSetTiltPosition = (stateObj) =>
+export const supportsSetTiltPosition = stateObj =>
   supportsFeature(stateObj, 128);
 
 export function isTiltOnly(stateObj) {
