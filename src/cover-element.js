@@ -1,5 +1,5 @@
-import { HassUtils } from "./hass/hass-utils";
-import { isTiltOnly } from "./hass/cover-model";
+import { HassUtils } from "./hass/hass-utils.js";
+import { isTiltOnly } from "./hass/cover-model.js";
 
 class HuiCoverElement extends HassUtils.LitElement {
   constructor() {
@@ -10,7 +10,7 @@ class HuiCoverElement extends HassUtils.LitElement {
   static get properties() {
     return {
       hass: {},
-      config: {},
+      config: {}
     };
   }
 
